@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="460" viewBox="0 0 920 460" font-family="Segoe UI, Arial, sans-serif">
+<defs><linearGradient id="lima" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#65a30d"/><stop offset="1" stop-color="#a3e635"/></linearGradient></defs>
+<rect width="920" height="460" rx="24" fill="#050505"/>
+<text x="48" y="52" font-size="27" font-weight="700" fill="#f7fee7">Os 4 pilares em ação</text>
+<text x="48" y="78" font-size="14" fill="#a3a380">ARA 101 · Pensamento Computacional — "Organizar a festa da turma", nota do plano 100/100</text>
+<text x="212" y="140" font-size="17" font-weight="700" fill="#ecfccb" text-anchor="end">Decomposição</text>
+<rect x="230" y="110" width="600" height="42" rx="21" fill="#ffffff" fill-opacity="0.08"/>
+<rect x="230" y="110" width="150" height="42" rx="21" fill="url(#lima)"/>
+<text x="846" y="140" font-size="19" font-weight="700" fill="#a3e635">2 · 25%</text>
+<text x="212" y="218" font-size="17" font-weight="700" fill="#ecfccb" text-anchor="end">Padrões</text>
+<rect x="230" y="188" width="600" height="42" rx="21" fill="#ffffff" fill-opacity="0.08"/>
+<rect x="230" y="188" width="150" height="42" rx="21" fill="url(#lima)"/>
+<text x="846" y="218" font-size="19" font-weight="700" fill="#a3e635">2 · 25%</text>
+<text x="212" y="296" font-size="17" font-weight="700" fill="#ecfccb" text-anchor="end">Abstração</text>
+<rect x="230" y="266" width="600" height="42" rx="21" fill="#ffffff" fill-opacity="0.08"/>
+<rect x="230" y="266" width="150" height="42" rx="21" fill="url(#lima)"/>
+<text x="846" y="296" font-size="19" font-weight="700" fill="#a3e635">2 · 25%</text>
+<text x="212" y="374" font-size="17" font-weight="700" fill="#ecfccb" text-anchor="end">Algoritmo</text>
+<rect x="230" y="344" width="600" height="42" rx="21" fill="#ffffff" fill-opacity="0.08"/>
+<rect x="230" y="344" width="150" height="42" rx="21" fill="url(#lima)"/>
+<text x="846" y="374" font-size="19" font-weight="700" fill="#a3e635">2 · 25%</text>
+<text x="48" y="434" font-size="13" fill="#a3a380">8 cartões · 8 dependências · padrão detectado: Sempre ×2 a cada passo (progressão geométrica).</text>
+</svg>
