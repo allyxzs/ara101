@@ -1,0 +1,98 @@
+{
+  "titulo": "Organizar a festa da turma",
+  "contexto": "30 pessoas, salão do bairro, sábado que vem. Orçamento fechado.",
+  "cartoes": [
+    {
+      "id": "lista-convidados",
+      "titulo": "Listar quem vai (30 pessoas)",
+      "pilar": "decomposicao"
+    },
+    {
+      "id": "orcamento",
+      "titulo": "Fechar o orçamento por pessoa",
+      "pilar": "abstracao",
+      "dependeDe": [
+        "lista-convidados"
+      ]
+    },
+    {
+      "id": "cardapio",
+      "titulo": "Montar o cardápio pelo padrão das festas passadas",
+      "pilar": "padroes",
+      "dependeDe": [
+        "orcamento"
+      ]
+    },
+    {
+      "id": "compras",
+      "titulo": "Comprar comida e bebida na quantidade certa",
+      "pilar": "algoritmo",
+      "dependeDe": [
+        "cardapio"
+      ]
+    },
+    {
+      "id": "salao",
+      "titulo": "Reservar o salão e as mesas",
+      "pilar": "decomposicao"
+    },
+    {
+      "id": "musica",
+      "titulo": "Playlist com o padrão que a turma sempre pede",
+      "pilar": "padroes",
+      "dependeDe": [
+        "lista-convidados"
+      ]
+    },
+    {
+      "id": "descartar-ruido",
+      "titulo": "Ignorar cor da toalha e enfeite caro (ruído)",
+      "pilar": "abstracao",
+      "dependeDe": [
+        "orcamento"
+      ]
+    },
+    {
+      "id": "montagem",
+      "titulo": "Montar tudo no dia, na ordem: mesas → comida → som",
+      "pilar": "algoritmo",
+      "dependeDe": [
+        "compras",
+        "salao",
+        "musica"
+      ]
+    }
+  ],
+  "sequencia": [
+    3,
+    6,
+    12,
+    24
+  ],
+  "atributos": [
+    {
+      "nome": "número de pessoas",
+      "relevante": true
+    },
+    {
+      "nome": "orçamento por pessoa",
+      "relevante": true
+    },
+    {
+      "nome": "restrições alimentares",
+      "relevante": true
+    },
+    {
+      "nome": "cor da toalha",
+      "relevante": false
+    },
+    {
+      "nome": "enfeite importado",
+      "relevante": false
+    },
+    {
+      "nome": "signo dos convidados",
+      "relevante": false
+    }
+  ]
+}
